@@ -1585,6 +1585,11 @@ impl<Rel: Relation> MidnightPK<Rel> {
     ) -> &ProvingKey<midnight_curves::Fq, KZGCommitmentScheme<midnight_curves::Bls12>> {
         &self.pk
     }
+
+    /// max bit len
+    pub fn max_bit_len(&self) -> u8 {
+        self.max_bit_len
+    }
 }
 
 /// Helper trait, used to abstract the circuit developer from Halo2's
