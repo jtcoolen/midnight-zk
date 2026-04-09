@@ -1228,7 +1228,7 @@
       "max_deg": "5",
       "permutations": "29",
       "point_sets": "5",
-      "rows": "35953",
+      "rows": "35914",
       "table_rows": "417"
     },
     "msm_by_bounded_scalars_3": {
@@ -1239,7 +1239,7 @@
       "max_deg": "5",
       "permutations": "29",
       "point_sets": "5",
-      "rows": "27655",
+      "rows": "27616",
       "table_rows": "417"
     },
     "mul_by_constant": {
@@ -1250,7 +1250,7 @@
       "max_deg": "5",
       "permutations": "29",
       "point_sets": "5",
-      "rows": "28565",
+      "rows": "28594",
       "table_rows": "417"
     },
     "neg": {
@@ -1472,7 +1472,7 @@
       "max_deg": "5",
       "permutations": "31",
       "point_sets": "5",
-      "rows": "21362",
+      "rows": "21339",
       "table_rows": "481"
     },
     "msm_by_bounded_scalars_3": {
@@ -1483,7 +1483,7 @@
       "max_deg": "5",
       "permutations": "31",
       "point_sets": "5",
-      "rows": "16425",
+      "rows": "16402",
       "table_rows": "481"
     },
     "mul_by_constant": {
@@ -1494,7 +1494,7 @@
       "max_deg": "5",
       "permutations": "31",
       "point_sets": "5",
-      "rows": "17015",
+      "rows": "16992",
       "table_rows": "481"
     },
     "neg": {

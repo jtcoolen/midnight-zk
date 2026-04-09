@@ -1179,6 +1179,15 @@ where
         Ok(p)
     }
 
+    /// Assigns a point without adding subgroup checks.
+    fn assign_without_subgroup_check(
+        &self,
+        layouter: &mut impl Layouter<F>,
+        p: Value<C::CryptographicGroup>,
+    ) -> Result<AssignedForeignPoint<F, C, B>, Error> {
+        self.assign_point_unchecked(layouter, p)
+    }
+
     /// Given `p` and `q`, returns `p + q`.
     ///
     /// This function is incomplete because it is not designed to deal with
